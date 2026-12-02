@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+server/.env
+client/.env
+*.local
+
+# Local data & databases
+server/data/
+chroma_data/
+*.db
+*.db-shm
+*.db-wal
+
+# Build & logs
+client/dist/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
